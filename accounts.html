@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ตั้งรหัสผ่านให้เหมาะกับแต่ละบัญชี เปิดการยืนยันหลายขั้นตอน และรู้ว่าต้องทำอะไรเมื่อพบการเข้าสู่ระบบที่ไม่คุ้นเคย">
+  <meta name="theme-color" content="#101226">
+  <title>ป้องกันบัญชี | ท่องเว็บอย่างปลอดภัย</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="site-header"><div class="shell header-inner">
+  <a href="index.html" class="brand"><span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-3 7-9V5l-7-3-7 3v8c0 6 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></svg></span><span><strong>Safe Web</strong><small>ท่องเว็บอย่างปลอดภัย</small></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> เมนู</button>
+  <nav class="nav" id="site-nav" aria-label="เมนูหลัก"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-3 7-9V5l-7-3-7 3v8c0 6 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></svg>หน้าแรก</a><a href="phishing.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5M4 6V4h2m12 0h2v2M4 18v2h2"/></svg>รู้ทันกลลวง</a><a href="accounts.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>ป้องกันบัญชี</a><a href="privacy.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/></svg>ความเป็นส่วนตัว</a><a href="quiz.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7l1-8Z"/></svg>แบบทดสอบ</a><a href="team.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2m2-15a3 3 0 0 1 0 6m1 3a4 4 0 0 1 3 4v2"/></svg>ผู้จัดทำ</a>
+    <details class="learning-menu">
+      <summary class="learning-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></svg> เรียนรู้เพิ่มเติม <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="learning-panel">
+        <a class="learning-link" href="verify.html"><span class="learning-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h3"/></svg></span><span><strong>ตรวจข่าวก่อนแชร์</strong><small>แยกหลักฐานออกจากคำกล่าวอ้าง</small></span><span class="learning-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a>
+        <a class="learning-link" href="gaming.html"><span class="learning-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 3.5l.7 4a2.5 2.5 0 0 1-4.2 2.3L15 15H9l-2.5 2.8a2.5 2.5 0 0 1-4.2-2.3l.7-4A4 4 0 0 1 7 8Z"/><path d="M7 10v4m-2-2h4m7 0h.01m3 1h.01"/></svg></span><span><strong>เกมออนไลน์ปลอดภัย</strong><small>ดูแลแชท การเติมเงิน และทีมที่เล่นด้วย</small></span><span class="learning-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a>
+        <a class="learning-link" href="index.html#resources"><span class="learning-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14"/></svg></span><span><strong>แหล่งเรียนรู้ออนไลน์</strong><small>เปิดคู่มือ วิดีโอ และเกมฝึกทักษะ</small></span><span class="learning-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a>
+        <div class="learning-external">
+          <span class="learning-group-label">เว็บไซต์หน่วยงาน</span>
+          <ul>
+            <li><a href="https://www.unicef.org/thailand/th/reports/คู่มือความปลอดภัยบนโลกออนไลน์สำหรับเด็กและเยาวชน-2568" target="_blank" rel="noopener noreferrer">UNICEF Thailand <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 18 6M9 6h9v9"/></svg></a></li>
+            <li><a href="https://www.thaipbs.or.th/verify/home" target="_blank" rel="noopener noreferrer">Thai PBS Verify <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 18 6M9 6h9v9"/></svg></a></li>
+            <li><a href="https://www.thaicert.or.th/" target="_blank" rel="noopener noreferrer">NCERT <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 18 6M9 6h9v9"/></svg></a></li>
+            <li><a href="https://www.etda.or.th/th/Useful-Resource/protect_data.aspx" target="_blank" rel="noopener noreferrer">ETDA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 18 6M9 6h9v9"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </nav>
+</div></header>
+<main id="main">
+  <section class="hero"><div class="shell hero-inner">
+    <div class="hero-copy"><span class="hero-tag"><span></span>บทเรียน 02</span><h1>ป้องกันบัญชี<br><em>ให้รัดกุม</em></h1><p>ตั้งรหัสผ่านให้เหมาะกับแต่ละบัญชี เปิดการยืนยันหลายขั้นตอน และรู้ว่าต้องทำอะไรเมื่อพบการเข้าสู่ระบบที่ไม่คุ้นเคย</p><div class="hero-actions"><a class="button primary" href="#content">อ่านบทเรียน<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></div>
+    <div class="hero-visual"><img src="accounts.jpg" width="1536" height="1024" alt="แม่กุญแจและกุญแจโลหะสำหรับปกป้องบัญชี" fetchpriority="high"></div>
+  </div></section>
+  <div class="shell main-content" id="content"><section class="section"><header class="section-head"><span class="eyebrow">เนื้อหาบทเรียน</span><h2>ดูแลบัญชีทีละขั้น</h2></header><div class="grid two"><article class="card detail"><span class="tile-icon" aria-hidden="true">01</span><h3>เลือกรหัสผ่านยาวและไม่ซ้ำ</h3><p>ตั้งรหัสผ่านแต่ละบัญชีให้ต่างกัน โดยตั้งเป้าความยาวอย่างน้อย 16 ตัวอักษรเมื่อบริการรองรับ หลีกเลี่ยงชื่อเล่น วันเกิด หรือเลขนักเรียนที่คนอื่นหาได้ง่าย</p></article><article class="card detail"><span class="tile-icon" aria-hidden="true">02</span><h3>ใช้ตัวจัดการรหัสผ่าน</h3><p>ตัวจัดการรหัสผ่านช่วยสร้างและเก็บรหัสที่ไม่ซ้ำกัน เลือกเครื่องมือที่ไว้ใจได้ และปกป้องบัญชีหลักของเครื่องมือนั้นด้วยรหัสที่เดายากและการยืนยันหลายขั้นตอน</p></article><article class="card detail"><span class="tile-icon" aria-hidden="true">03</span><h3>เปิดการยืนยันหลายขั้นตอน</h3><p>เข้าเมนูความปลอดภัยของบัญชี แล้วเปิด MFA หรือ 2FA ตามตัวเลือกของบริการ เก็บรหัสกู้คืนให้ปลอดภัย หากได้รับคำขอยืนยันที่ไม่ได้เริ่มเอง ให้ปฏิเสธและตรวจสอบบัญชี</p></article><article class="card detail"><span class="tile-icon" aria-hidden="true">04</span><h3>เตรียมรับมือบัญชีผิดปกติ</h3><p>หากมีข้อความแจ้งการเข้าสู่ระบบที่ไม่รู้จัก ให้เปิดบริการโดยตรง ตรวจอุปกรณ์ที่เข้าสู่ระบบ นำเครื่องที่ไม่รู้จักออก และตรวจอีเมลหรือเบอร์โทรสำหรับกู้คืน</p></article></div></section>
+<section class="section compact">
+  <header class="section-head"><span class="eyebrow">ตั้งค่าบัญชี</span><h2>สิ่งที่ตรวจเพิ่มได้หลังเปิด MFA</h2></header>
+  <div class="grid two">
+    <article class="card extra-card">
+      <h3>เริ่มจากอีเมลที่ใช้กู้คืน</h3>
+      <p>ทำรายการว่าบัญชีใดใช้อีเมลนี้รับลิงก์รีเซ็ตรหัสผ่าน แล้วตรวจความปลอดภัยของอีเมลก่อนบัญชีอื่น หากอีเมลเป็นบัญชีโรงเรียน ให้ถามผู้ดูแลว่าต้องติดต่อใครเมื่อลืมรหัส</p>
+    </article>
+    <article class="card extra-card">
+      <h3>ใช้รหัสยืนยันกับการเข้าสู่ระบบที่เริ่มเอง</h3>
+      <p>กรอกรหัสยืนยันได้ในหน้าเข้าสู่ระบบทางการที่เปิดเองเท่านั้น เมื่อมีคนทักมาขอรหัส โดยอ้างว่าเป็นเจ้าหน้าที่หรือขอให้ช่วยกู้บัญชี ให้หยุดและตรวจสอบผ่านช่องทางของบริการ</p>
+    </article>
+    <article class="card extra-card">
+      <h3>เตรียมย้ายเครื่องโดยยังเข้าบัญชีได้</h3>
+      <p>ก่อนเปลี่ยนโทรศัพท์ ให้ตรวจเบอร์และอีเมลกู้คืนกับวิธียืนยันตัวตน ทดสอบว่าเครื่องใหม่เข้าสู่ระบบได้ แล้วจึงนำเครื่องเก่าออกจากรายการอุปกรณ์ของบัญชี</p>
+    </article>
+    <article class="card extra-card">
+      <h3>ตรวจอีเมลขาออกและการส่งต่อ</h3>
+      <p>หากสงสัยว่ามีคนใช้อีเมลของเรา ให้ดูโฟลเดอร์จดหมายที่ส่งแล้วและการตั้งค่าส่งต่อ ลบกฎที่ไม่รู้จัก แล้วแจ้งผู้ติดต่อที่ได้รับข้อความผิดปกติให้ข้ามข้อความนั้น</p>
+    </article>
+  </div>
+</section>
+<section class="section compact">
+  <header class="section-head"><span class="eyebrow">เตรียมรับมือ</span><h2>เมื่อเข้าใช้บัญชีไม่ได้</h2></header>
+  <div class="grid two">
+    <article class="card extra-card">
+      <h3>ใช้อุปกรณ์และช่องทางที่คุ้นเคย</h3>
+      <p>จากอุปกรณ์ที่ไว้ใจได้ ให้เปิดหน้าช่วยเหลือของบริการแล้วทำตามขั้นตอนกู้บัญชี ถ้าบัญชีถูกจัดการโดยโรงเรียน ให้ติดต่อครูหรือผู้ดูแลระบบเพื่อขอคืนสิทธิ์</p>
+    </article>
+    <article class="card extra-card">
+      <h3>ตรวจบัญชีอื่นหลังได้บัญชีคืน</h3>
+      <p>ทบทวนว่ามีบัญชีไหนใช้รหัสเดียวกันหรือใช้อีเมลนี้เป็นช่องทางกู้คืน จากนั้นเปลี่ยนรหัสที่ซ้ำและตรวจประวัติการเข้าสู่ระบบของบัญชีเหล่านั้นด้วย</p>
+    </article>
+  </div>
+</section>
+<section class="section compact"><div class="scenario"><span class="eyebrow">ลองคิดจากสถานการณ์</span><h2>ใช้คอมพิวเตอร์ร่วมกันที่โรงเรียน</h2><p>เมื่อใช้เครื่องส่วนรวม ให้หลีกเลี่ยงการบันทึกรหัสผ่านในเบราว์เซอร์ ออกจากระบบเมื่อทำงานเสร็จ ปิดหน้าเว็บ และเก็บไฟล์งานส่วนตัวออกจากเครื่องตามกติกาของโรงเรียน</p><a class="button secondary" href="privacy.html">ต่อไป · ความเป็นส่วนตัว<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></section>
+    <section class="section compact lesson-video" id="video" aria-labelledby="lesson-video-title">
+      <div class="video-card">
+        <span class="video-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></span>
+        <div class="video-copy">
+          <span class="video-source">วิดีโอประกอบบทเรียน · CISA · ภาษาอังกฤษ</span>
+          <h2 id="lesson-video-title">การยืนยันตัวตนหลายขั้นตอน</h2>
+          <p>แอนิเมชันอธิบายว่าทำไมบัญชีจึงปลอดภัยขึ้นเมื่อมีการยืนยันเพิ่มเติม</p>
+          <div class="video-actions">
+            <button type="button" class="button primary video-load" aria-controls="lesson-player" hidden>เล่นวิดีโอ</button>
+            <a class="button secondary video-original" href="https://www.youtube.com/watch?v=QWwaidg3AtY" target="_blank" rel="noopener noreferrer">เปิดใน YouTube <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="video-frame" id="lesson-player" hidden></div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-shell">
+    <div class="footer-grid">
+      <div class="footer-feature">
+        <div class="footer-decoration" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-3 7-9V5l-7-3-7 3v8c0 6 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-3 7-9V5l-7-3-7 3v8c0 6 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span><strong>Safe Web</strong><small>ท่องเว็บอย่างปลอดภัย</small></span>
+        </a>
+        <p>สื่อการเรียนรู้เรื่องความปลอดภัยออนไลน์</p>
+        <a class="footer-cta" href="quiz.html">ลองทำแบบทดสอบ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <nav class="footer-panel footer-nav" aria-label="เมนูที่เกี่ยวข้อง">
+        <h2><span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4 4-2Z"/></svg></span>เมนูที่เกี่ยวข้อง</h2>
+        <ul><li><a href="index.html">หน้าแรก <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="privacy.html">ความเป็นส่วนตัว <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="team.html">ผู้จัดทำ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="index.html#resources">แหล่งเรียนรู้ออนไลน์ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="verify.html">ตรวจข่าวก่อนแชร์ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li><li><a href="gaming.html">เกมออนไลน์ปลอดภัย <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></li></ul>
+      </nav>
+      <section class="footer-panel footer-references">
+        <h2><span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14"/></svg></span>แหล่งอ้างอิงของหน้านี้</h2>
+        <ul><li><a href="https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf" target="_blank" rel="noopener noreferrer">CISA · 4 วิธีใช้อินเทอร์เน็ตอย่างปลอดภัย <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 18 6M9 6h9v9"/></svg></a></li><li><a href="https://support.google.com/accounts/answer/6294825?hl=th" target="_blank" rel="noopener noreferrer">Google Account Help · รับมือเมื่อสงสัยว่าบัญชีถูกเข้าถึง <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 18 6M9 6h9v9"/></svg></a></li><li><a href="https://www.youtube.com/watch?v=QWwaidg3AtY" target="_blank" rel="noopener noreferrer">CISA · ภาษาอังกฤษ · การยืนยันตัวตนหลายขั้นตอน ↗</a></li></ul>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-school"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-6 9 6M5 10v10h14V10M10 20v-5h4v5"/><circle cx="12" cy="10" r="1"/></svg> โรงเรียนวัดสามัคคีธรรม</span>
+      <a class="footer-top" href="#top">กลับด้านบน <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
